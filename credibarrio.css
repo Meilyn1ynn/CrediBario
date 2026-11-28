@@ -29,3 +29,15 @@ input,select,textarea{width:100%;padding:11px 13px;border:1px solid var(--bd);bo
 @media(max-width:860px){.app{grid-template-columns:1fr}.side{position:static;height:auto}.nav{display:flex;flex-wrap:wrap;gap:4px}.two,.g2{grid-template-columns:1fr}.wrap{padding:24px 16px}.tot{grid-template-columns:1fr}.tot div{border:0;padding:6px 0}}
 
 .badge.gr{background:#e8effe;color:#2b5bd7}select:disabled,input:disabled,input[readonly]{cursor:not-allowed;opacity:.75;background:var(--bg)}
+
+input[type=checkbox]{width:auto;accent-color:var(--p)}
+
+/* Íconos PNG (carpeta imagenes/) */
+.ico{width:18px;height:18px;vertical-align:-3px;margin-right:6px}
+.nav a .ico{width:20px;height:20px;margin:0;filter:brightness(0) invert(1);opacity:.9}
+.stat .ic .ico{width:22px;height:22px;margin:0}.logo .ico{width:24px;height:24px;margin:0}.ico.big{width:46px;height:46px;margin:0}
+.btn .ico{filter:brightness(0) invert(1)}.note .ico{width:13px;height:13px;margin-right:4px;vertical-align:-2px}.hd h3 .ico{width:20px;height:20px}
+.badge.s{background:#eef1f5;color:#6b7a99}
+
+@media(min-width:861px){.tot.hi{grid-template-columns:repeat(4,1fr)}}
+.tot.hi{background:#eef6f5;border-left:4px solid var(--pa)}.tot.hi b{color:var(--p);font-size:22px}.tot.hi small{font-weight:600}
